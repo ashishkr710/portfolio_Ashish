@@ -10,7 +10,7 @@ import Contact from './sections/Contact';
 import Footer from './sections/Footer';
 import CursorGlow from './components/CursorGlow';
 import ScrollProgress from './components/ScrollProgress';
-import BlackHoleEffect from './components/BlackHoleEffect';
+// import BlackHoleEffect from './components/BlackHoleEffect';
 import { motion, AnimatePresence } from 'framer-motion';
 
 function App() {
@@ -59,7 +59,7 @@ function App() {
           >
             <ScrollProgress />
             <CursorGlow />
-            <BlackHoleEffect />
+            {/* <BlackHoleEffect /> */}
             <Navbar />
 
             <div style={{ filter: 'url(#blackhole-lens)' }} className="will-change-[filter]">

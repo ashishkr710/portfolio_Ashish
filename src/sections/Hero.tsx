@@ -33,7 +33,7 @@ const Hero: React.FC = () => {
             transition={{ delay: 0.2 }}
             className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold border border-primary/20 mb-6"
           >
-            Available for New Projects
+            Available for New Opportunities 😎
           </motion.span>
 
           <motion.h1
